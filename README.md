@@ -55,7 +55,3 @@ Las cargas crudas (límites administrativos GADM `DEU_adm*`, red vial/ferroviari
 ## Stack
 
 `PostgreSQL` · `PostGIS` · `postgis_raster` · `SQL` · `QGIS` · modelado dimensional (copo de nieve)
-
----
-
-> Trabajo académico grupal (Maestría en Ciencia de Datos, ITBA). El diseño del esquema y las consultas espaciales de este repositorio corresponden a mi aporte al trabajo.
