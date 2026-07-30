@@ -1,0 +1,13 @@
+# Datos crudos (públicos y pesados) — cargas GADM/DIVA-GIS de Alemania
+Creacion Tablas.sql
+DEU_*.sql
+DEU_*.tif
+*.dump
+geonames-*.csv
+
+# Proyectos QGIS y binarios grandes
+*.qgz
+*.tif
+
+# SO
+.DS_Store
